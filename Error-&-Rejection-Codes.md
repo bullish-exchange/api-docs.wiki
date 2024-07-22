@@ -102,7 +102,7 @@
 | 3023 | Duplicated order handle  |
 | 3031 | Price is out of range  |
 | 3032 | Order is either closed or rejected |
-| 3033 | Leverage increase not permitted |
+| 3047 | Leverage increase not permitted |
 | 3064 | Incoming order failed to make or take |
 | 6001 | Open |
 | 6002 | Executed |
