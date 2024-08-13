@@ -50,6 +50,8 @@
 | 3034 | Rate limit exceeded |
 | 3035 | Global rate limit exceeded |
 | 3064 | Incoming order failed to make or take |
+| 3065 | Market open interest limit exceeded |
+| 3066 | Account concentration limit exceeded |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -106,6 +108,8 @@
 | 3032 | Order is either closed or rejected |
 | 3047 | Leverage increase not permitted |
 | 3064 | Incoming order failed to make or take |
+| 3065 | Market open interest limit exceeded |
+| 3066 | Account concentration limit exceeded |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
