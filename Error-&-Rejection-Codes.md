@@ -52,6 +52,7 @@
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
+| 3067 | Market is expiring or expired |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -110,6 +111,7 @@
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
+| 3067 | Market is expiring or expired |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
