@@ -40,6 +40,9 @@
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
+| 3004 | Unable to adjust balance |
+| 3005 | Insufficient balance |
+| 3006 | Insufficient collateral |
 | 3007 | Duplicated order id  |
 | 3020 | Unsolicited cancel |
 | 3021 | Forced cancel  |
@@ -101,6 +104,9 @@
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
+| 3004 | Unable to adjust balance |
+| 3005 | Insufficient balance |
+| 3006 | Insufficient collateral |
 | 3007 | Duplicated order id  |
 | 3020 | Unsolicited cancel |
 | 3021 | Forced cancel  |
