@@ -114,6 +114,15 @@
 | 3031 | Price is out of range  |
 | 3032 | Order is either closed or rejected |
 | 3047 | Leverage increase not permitted |
+| 3048 | Reached max borrowing |
+| 3049 | Mo more open loans available |
+| 3051 | Insufficient iou balance |
+| 3052 | Insufficient uoi balance |
+| 3059 | Reached minimum collateral requirement |
+| 3060 | Reached minimum collateral requirement |
+| 3061 | Insufficient insurance owed balance |
+| 3062 | Reached max liability |
+| 3063 | Missing request id |
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
