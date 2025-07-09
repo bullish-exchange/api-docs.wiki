@@ -7,65 +7,66 @@
 - For instance, the `OrdRejReason` 2009 will always refer to an invalid market symbol.
 
 | OrdRejReason | Text |
-| ---------- |---------------- |
-| 1 | Unknown symbol |
-| 5 | Unknown order |
-| 6 |  Duplicate order |
-| 13 | Incorrect quantity |
-| 15 | Invalid account |
-| 18 | Invalid price |
-| 1001 | Ok |
-| 1002 | Unable to place request  |
-| 2001 | Bad incoming request |
-| 2002 | Invalid user's client id |
-| 2003 | Invalid handle |
-| 2004 | Invalid quantity |
-| 2005 | Unknown error  |
-| 2006 | Invalid account type, account must be spot |
-| 2007 | Account already exist  |
-| 2008 | Invalid side, side must me from buy or sell  |
-| 2009 | Invalid market |
-| 2010 | Account doesn't exist  |
-| 2011 | Account types are different  |
-| 2012 | Invalid price  |
-| 2013 | Invalid order type, type must be from limit, market, stop-limit  |
-| 2015 | Exceeded maximum amount of allowed open margin orders  |
-| 2016 | Unknown request type |
-| 2017 | Invalid order id |
-| 2018 | Unknown time in force option |
-| 2020 | Margin trading is not allowed  |
-| 2021 | Exceeded maximum amount of allowed open spot orders  |
-| 2029 | Invalid request id |
-| 2035 | Invalid nonce  |
-| 3001 | Account doesn't have sufficient balance  |
-| 3002 | Order is not found |
-| 3003 | Borrowing is unavailable |
-| 3004 | Unable to adjust balance |
-| 3005 | Insufficient balance |
-| 3006 | Insufficient collateral |
-| 3007 | Duplicated order id  |
-| 3020 | Unsolicited cancel |
-| 3021 | Forced cancel  |
-| 3023 | Duplicated order handle  |
-| 3031 | Price is out of range  |
-| 3032 | Order is either closed or rejected |
-| 3033 | Leverage increase not permitted |
-| 3034 | Rate limit exceeded |
-| 3035 | Global rate limit exceeded |
-| 3064 | Incoming order failed to make or take |
-| 3065 | Market open interest limit exceeded |
-| 3066 | Account concentration limit exceeded |
-| 3067 | Market is expiring or expired |
-| 6001 | Open |
-| 6002 | Executed |
-| 6003 | Matured  |
-| 6004 | Expired  |
-| 6005 | User cancelled |
-| 6007 | Self cross prevention  |
-| 6011 | Self cross prevention amend  |
-| 6012 | Stop limit amend  |
-| 6013 | Partially filled  |
-| 6014 | Order accepted  |
+|--------------|---------------- |
+| 1            | Unknown symbol |
+| 5            | Unknown order |
+| 6            |  Duplicate order |
+| 13           | Incorrect quantity |
+| 15           | Invalid account |
+| 18           | Invalid price |
+| 1001         | Ok |
+| 1002         | Unable to place request  |
+| 2001         | Bad incoming request |
+| 2002         | Invalid user's client id |
+| 2003         | Invalid handle |
+| 2004         | Invalid quantity |
+| 2005         | Unknown error  |
+| 2006         | Invalid account type, account must be spot |
+| 2007         | Account already exist  |
+| 2008         | Invalid side, side must me from buy or sell  |
+| 2009         | Invalid market |
+| 2010         | Account doesn't exist  |
+| 2011         | Account types are different  |
+| 2012         | Invalid price  |
+| 2013         | Invalid order type, type must be from limit, market, stop-limit  |
+| 2015         | Exceeded maximum amount of allowed open margin orders  |
+| 2016         | Unknown request type |
+| 2017         | Invalid order id |
+| 2018         | Unknown time in force option |
+| 2020         | Margin trading is not allowed  |
+| 2021         | Exceeded maximum amount of allowed open spot orders  |
+| 2029         | Invalid request id |
+| 2035         | Invalid nonce  |
+| 3001         | Account doesn't have sufficient balance  |
+| 3002         | Order is not found |
+| 3003         | Borrowing is unavailable |
+| 3004         | Unable to adjust balance |
+| 3005         | Insufficient balance |
+| 3006         | Insufficient collateral |
+| 3007         | Duplicated order id  |
+| 3020         | Unsolicited cancel |
+| 3021         | Forced cancel  |
+| 3023         | Duplicated order handle  |
+| 3031         | Price is out of range  |
+| 3032         | Order is either closed or rejected |
+| 3033         | Leverage increase not permitted |
+| 3034         | Rate limit exceeded |
+| 3035         | Global rate limit exceeded |
+| 3064         | Incoming order failed to make or take |
+| 3065         | Market open interest limit exceeded |
+| 3066         | Account concentration limit exceeded |
+| 3067         | Market is expiring or expired |
+| 6001         | Open |
+| 6002         | Executed |
+| 6003         | Matured  |
+| 6004         | Expired  |
+| 6005         | User cancelled |
+| 6007         | Self cross prevention  |
+| 6011         | Self cross prevention amend  |
+| 6012         | Stop limit amend  |
+| 6013         | Partially filled  |
+| 6014         | Order accepted  |
+| 6019         | MMP cancelled  |
 
 # REST API
 
@@ -137,6 +138,7 @@
 | 6012 | Stop limit amend  |
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
+| 6019 | MMP cancelled  |
 
 ## Custody statusReasonCode Map
 
