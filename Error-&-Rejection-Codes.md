@@ -170,3 +170,42 @@
 | 8335 | Withdrawal destination does not belong to user |
 | 8336 | Withdrawal destination not whitelisted |
 | 8399 | Unknown error |
+
+## OTC Trade statusReasonCode Map
+
+- The `statusReasonCode` is a field on an Order which provides details on the reasoning for the current state of the order.
+- The `statusReason` is the textual description which explains the `statusReasonCode`.
+- While the exact wording of the `statusReason` may change, `statusReasonCode` always refers to the same `statusReason` in a general sense.
+- For instance, the `statusReasonCode` 9028 will always refer to an expired OTC trade.
+
+| statusReasonCode | statusReason |
+| ---------- |---------------- |
+| 9001 | Missing required fields |
+| 9002 | sharedMatchKey must consist of alpha-numeric characters and have length between 12 and 64 inclusive |
+| 9003 | Invalid side, side must be from BUY or SELL |
+| 9004 | clientOtcTradeId must be numeric and does not start with 0 |
+| 9005 | The number of OTC trade legs exceeds 25. A single OTC trade cannot have more than 25 trade legs. |
+| 9006 | quantity must be positive with precision of the base asset |
+| 9007 | price must be positive with precision of the quote asset |
+| 9008 | otcTradeId must be numeric and does not start with 0 |
+| 9009 | Invalid symbol |
+| 9010 | Invalid trading account ID. A valid trading account ID begins with 111 |
+| 9011 | Missing BX-SIGNATURE header |
+| 9012 | Missing BX-NONCE header |
+| 9013 | Missing BX-TIMESTAMP header |
+| 9014 | BX-TIMESTAMP header cannot be parsed as a long integer or is outside valid range |
+| 9015 | BX-NONCE header cannot be parsed as a long integer, is outside valid range or is not greater than last nonce |
+| 9016 | BX-REFERRER header cannot be parsed as a long integer or is outside valid range |
+| 9017 | Invalid market type. Supported market types are: PERPETUAL, DATED_FUTURE, OPTION |
+| 9018 | Unauthorized to trade OTC |
+| 9019 | Remarks cannot exceed 255 characters long |
+| 9020 | Cancel request requires either otcTradeId or clientOtcTradeId |
+| 9021 | Each trade leg must have distinct symbol |
+| 9022 | OTC trade not found |
+| 9023 | Trade booking rejected |
+| 9024 | OTC trade already exists |
+| 9025 | Shared match key is duplicated |
+| 9026 | Invalid taker side |
+| 9027 | Counterparty trade inputs mismatch |
+| 9028 | OTC trade has expired |
+| 9999 | Unexpected error |
