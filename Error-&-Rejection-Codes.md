@@ -208,4 +208,5 @@
 | 9026 | Invalid taker side |
 | 9027 | Counterparty trade inputs mismatch |
 | 9028 | OTC trade has expired |
+| 9029 | Invalid command type |
 | 9999 | Unexpected error |
