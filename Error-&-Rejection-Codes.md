@@ -56,6 +56,7 @@
 | 3065         | Market open interest limit exceeded |
 | 3066         | Account concentration limit exceeded |
 | 3067         | Market is expiring or expired |
+| 3073         | Cannot place new MMP order during MMP frozen period |
 | 6001         | Open |
 | 6002         | Executed |
 | 6003         | Matured  |
@@ -78,7 +79,7 @@
 - For instance, the `statusReasonCode` 2009 will always refer to an invalid market symbol.
 
 | statusReasonCode | statusReason |
-| ---------- |---------------- |
+| ---- |---------------- |
 | 1001 | Ok |
 | 1002 | Unable to place request  |
 | 2001 | Bad incoming request |
@@ -128,6 +129,7 @@
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
 | 3067 | Market is expiring or expired |
+| 3073 | Cannot place new MMP order during MMP frozen period |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
