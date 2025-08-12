@@ -56,6 +56,7 @@
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
 | 3067 | Market is expiring or expired |
+| 3073 | Cannot place new MMP order during MMP frozen period |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -66,6 +67,7 @@
 | 6012 | Stop limit amend  |
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
+| 6019 | MMP cancelled  |
 
 # REST API
 
@@ -127,6 +129,7 @@
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
 | 3067 | Market is expiring or expired |
+| 3073 | Cannot place new MMP order during MMP frozen period |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -137,6 +140,7 @@
 | 6012 | Stop limit amend  |
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
+| 6019 | MMP cancelled  |
 
 ## Custody statusReasonCode Map
 
