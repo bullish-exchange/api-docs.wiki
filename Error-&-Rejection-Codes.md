@@ -188,7 +188,7 @@
 | 9002 | sharedMatchKey must consist of alpha-numeric characters and have length between 12 and 64 inclusive |
 | 9003 | Invalid side, side must be BUY or SELL |
 | 9004 | clientOtcTradeId must be numeric and should not start with 0 |
-| 9005 | A single OTC trade cannot have more than 25 trade legs. |
+| 9005 | A single OTC trade cannot have more than 25 trade legs |
 | 9006 | quantity must be positive with the same precision as the base asset |
 | 9007 | price must be positive with the same precision as the quote asset |
 | 9008 | otcTradeId must be numeric and should not start with 0 |
