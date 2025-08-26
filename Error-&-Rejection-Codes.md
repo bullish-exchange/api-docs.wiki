@@ -36,7 +36,6 @@
 | 2020 | Margin trading is not allowed  |
 | 2021 | Exceeded maximum amount of allowed open spot orders  |
 | 2029 | Invalid request id |
-| 2106 | Action Temporarily Rejected. Please retry |
 | 2035 | Invalid nonce  |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
@@ -57,6 +56,7 @@
 | 3065 | Market open interest limit exceeded |
 | 3066 | Account concentration limit exceeded |
 | 3067 | Market is expiring or expired |
+| 3071 | Action Temporarily Rejected. Please retry |
 | 3073 | Cannot place new MMP order during MMP frozen period |
 | 6001 | Open |
 | 6002 | Executed |
@@ -104,6 +104,7 @@
 | 2021 | Exceeded maximum amount of allowed open spot orders  |
 | 2029 | Invalid request id |
 | 2035 | Invalid nonce  |
+| 2106 | Action Temporarily Rejected. Please retry |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
