@@ -36,6 +36,7 @@
 | 2020 | Margin trading is not allowed  |
 | 2021 | Exceeded maximum amount of allowed open spot orders  |
 | 2029 | Invalid request id |
+| 2106 | Action Temporarily Rejected. Please retry |
 | 2035 | Invalid nonce  |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
