@@ -69,6 +69,7 @@
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
 | 6019 | MMP cancelled  |
+| 6050 | The exchange is undergoing maintenance |
 
 # REST API
 
@@ -143,6 +144,12 @@
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
 | 6019 | MMP cancelled  |
+| 6041 | Transfers are disabled for this market |
+| 6042 | Amends are disabled for this market |
+| 6043 | Cancels are disabled for this market |
+| 6044 | Orders are disabled for this market |
+| 6045 | Margin orders are disabled for this market |
+| 6046 | Spot orders are disabled for this market |
 
 ## Custody statusReasonCode Map
 
