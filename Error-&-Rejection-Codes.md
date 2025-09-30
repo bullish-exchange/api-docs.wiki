@@ -125,7 +125,7 @@
 | 3059 | Reached minimum collateral requirement |
 | 3060 | Reached minimum collateral requirement |
 | 3061 | Insufficient insurance owed balance |
-| 3062 | Reached max liability |
+| 3062 | Reached risk limit |
 | 3063 | Missing request id |
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
