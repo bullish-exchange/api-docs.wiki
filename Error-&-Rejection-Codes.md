@@ -106,7 +106,6 @@
 | 2029 | Invalid request id |
 | 2035 | Invalid nonce  |
 | 2106 | Action Temporarily Rejected. Please retry |
-| 2108 | Cannot reset MMP configuration as there are open MMP orders |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
@@ -227,3 +226,11 @@
 | 9028 | OTC trade has expired |
 | 9029 | Invalid command type |
 | 9999 | Unexpected error |
+
+## MMP/Other command statusReasonCode Map
+
+| statusReasonCode | statusReason |
+| ---------- |---------------- |
+| 2104 | Invalid MMP config request |
+| 2105 | Invalid MMP config reset request |
+| 2108 | Cannot reset MMP configuration as there are open MMP orders |
