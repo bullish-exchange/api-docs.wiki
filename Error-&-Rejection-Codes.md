@@ -50,7 +50,7 @@
 | 3031 | Price is out of range  |
 | 3032 | Order is either closed or rejected |
 | 3033 | Leverage increase not permitted |
-| 3034 | Rate limit exceeded |
+| 3034 | Account specifc rate limit exceeded |
 | 3035 | Global rate limit exceeded |
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
