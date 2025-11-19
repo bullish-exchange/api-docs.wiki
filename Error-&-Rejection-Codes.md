@@ -225,6 +225,9 @@
 | 9027 | Counterparty trade inputs mismatch |
 | 9028 | OTC trade has expired |
 | 9029 | Invalid command type |
+| 9030 | The OTC trade is no longer eligible for acceptance |
+| 9031 | Cannot match OTC Trade on the same account |
+| 9032 | OTC Trade has expired or no longer valid for matching |
 | 9999 | Unexpected error |
 
 ## MMP/Other command statusReasonCode Map
