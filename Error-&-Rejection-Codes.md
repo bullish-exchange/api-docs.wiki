@@ -186,6 +186,10 @@
 | 8335 | Withdrawal destination does not belong to user |
 | 8336 | Withdrawal destination not whitelisted |
 | 8399 | Unknown error |
+| 8401 | INSUFFICIENT_BALANCE (On transfer history) |
+| 8402 | FAILED_CREDIT_CHECK_LOC (On transfer history) |
+| 8403 | FAILED_CREDIT_CHECK_DEFERRED_SETTLEMENT (On transfer history) |
+| 8499 | INTERNAL_ERROR (On transfer history) |
 
 ## OTC Trade statusReasonCode Map
 
