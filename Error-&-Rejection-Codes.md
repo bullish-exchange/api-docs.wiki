@@ -232,6 +232,10 @@
 | 9030 | The OTC trade is no longer eligible for acceptance |
 | 9031 | Cannot match OTC Trade on the same account |
 | 9032 | OTC Trade has expired or no longer valid for matching |
+| 9033 | Reached max leverage on this account |
+| 9034 | Fee borrowing is unavailable on this account |
+| 9035 | Borrowing is unavailable on this account, Account has open loans |
+| 9036 | OTC trade cannot be processed due to an issue with your counterparty. Contact Bullish Support |
 | 9999 | Unexpected error |
 
 ## MMP/Other command statusReasonCode Map
