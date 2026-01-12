@@ -133,6 +133,8 @@
 | 3066 | Account concentration limit exceeded |
 | 3067 | Market is expiring or expired |
 | 3073 | Cannot place new MMP order during MMP frozen period |
+| 3077 | Credit settlement check failed on line of credit |
+| 3078 | Credit settlement check failed on deferred settlement |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
