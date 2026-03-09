@@ -238,6 +238,7 @@
 | 9034 | Fee borrowing is unavailable on this account |
 | 9035 | Borrowing is unavailable on this account, Account has open loans |
 | 9036 | OTC trade cannot be processed due to an issue with your counterparty. Contact Bullish Support |
+| 9040 | Interdealer broker cannot match OTC Trade within the same institution |
 | 9999 | Unexpected error |
 
 ## MMP/Other command statusReasonCode Map
