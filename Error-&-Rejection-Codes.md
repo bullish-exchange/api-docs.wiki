@@ -201,7 +201,7 @@
 - For instance, the `statusReasonCode` 9028 will always refer to an expired OTC trade.
 
 | statusReasonCode | statusReason |
-| ---------- |---------------- |
+| --- | --- |
 | 9001 | Missing required fields |
 | 9002 | sharedMatchKey must consist of alpha-numeric characters and have length between 12 and 64 inclusive |
 | 9003 | Invalid side, side must be BUY or SELL |
@@ -221,13 +221,13 @@
 | 9017 | Invalid market type. Supported market types are: PERPETUAL, DATED_FUTURE, OPTION |
 | 9018 | Unauthorized to trade OTC |
 | 9019 | Remarks cannot exceed 255 characters long |
-| 9020 | Cancel request requires either otcTradeId or clientOtcTradeId |
+| 9020 | Incoming request requires either otcTradeId or clientOtcTradeId |
 | 9021 | Cannot submit multiple trade legs for the same market in a single OTC transaction |
 | 9022 | OTC trade not found |
 | 9023 | Trade booking rejected |
 | 9024 | OTC trade already exists |
 | 9025 | Shared match key is not unique |
-| 9026 | Not distinct maker/take role with counterparty |
+| 9026 | Not distinct maker/taker role with counterparty |
 | 9027 | Counterparty trade inputs mismatch |
 | 9028 | OTC trade has expired |
 | 9029 | Invalid command type |
@@ -238,8 +238,12 @@
 | 9034 | Fee borrowing is unavailable on this account |
 | 9035 | Borrowing is unavailable on this account, Account has open loans |
 | 9036 | OTC trade cannot be processed due to an issue with your counterparty. Contact Bullish Support |
+| 9037 | Cancelled by user |
+| 9038 | Cancelled by counterparty |
+| 9039 | Cancelled by broker |
 | 9040 | Interdealer broker cannot match OTC Trade within the same institution |
-| 9999 | Unexpected error |
+| 9999 | Something went wrong |
+
 
 ## MMP/Other command statusReasonCode Map
 
