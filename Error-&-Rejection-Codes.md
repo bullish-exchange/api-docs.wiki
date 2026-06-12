@@ -37,6 +37,7 @@
 | 2021 | Exceeded maximum amount of allowed open spot orders  |
 | 2029 | Invalid request id |
 | 2035 | Invalid nonce  |
+| 2115 | Invalid auction |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
@@ -58,6 +59,13 @@
 | 3067 | Market is expiring or expired |
 | 3071 | Action Temporarily Rejected. Please retry |
 | 3070 | Cannot place new MMP order during MMP frozen period |
+| 3082 | No active auction for this market |
+| 3083 | Auction order creation is disabled in the current phase |
+| 3084 | Auction order amendment is disabled in the current phase |
+| 3085 | Auction order cancellation is disabled in the current phase |
+| 3086 | GTX order is missing auction ID |
+| 3087 | Auction ID is not allowed on non-GTX orders |
+| 3090 | Auction orders only support MARKET and LIMIT order types |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -70,6 +78,11 @@
 | 6014 | Order accepted  |
 | 6015 | Filled  |
 | 6019 | MMP cancelled  |
+| 6021 | Auction order unfilled at cross |
+| 6022 | Auction order excluded by price collar |
+| 6023 | Auction order cancelled due to insufficient margin |
+| 6024 | Auction order cancelled due to bulk cancel |
+| 6026 | Order GUID does not belong to the supplied auctionId |
 
 # REST API
 
@@ -106,6 +119,7 @@
 | 2029 | Invalid request id |
 | 2035 | Invalid nonce  |
 | 2106 | Action Temporarily Rejected. Please retry |
+| 2115 | Invalid auction |
 | 3001 | Account doesn't have sufficient balance  |
 | 3002 | Order is not found |
 | 3003 | Borrowing is unavailable |
@@ -135,6 +149,13 @@
 | 3073 | Cannot place new MMP order during MMP frozen period |
 | 3077 | Credit settlement check failed on line of credit |
 | 3078 | Credit settlement check failed on deferred settlement |
+| 3082 | No active auction for this market |
+| 3083 | Auction order creation is disabled in the current phase |
+| 3084 | Auction order amendment is disabled in the current phase |
+| 3085 | Auction order cancellation is disabled in the current phase |
+| 3086 | GTX order is missing auction ID |
+| 3087 | Auction ID is not allowed on non-GTX orders |
+| 3090 | Auction orders only support MARKET and LIMIT order types |
 | 6001 | Open |
 | 6002 | Executed |
 | 6003 | Matured  |
@@ -148,6 +169,11 @@
 | 6015 | Filled  |
 | 6018 | Price must be of tick size |
 | 6019 | MMP cancelled  |
+| 6021 | Auction order unfilled at cross |
+| 6022 | Auction order excluded by price collar |
+| 6023 | Auction order cancelled due to insufficient margin |
+| 6024 | Auction order cancelled due to bulk cancel |
+| 6026 | Order GUID does not belong to the supplied auctionId |
 | 6041 | Transfers are disabled for this market |
 | 6042 | Amends are disabled for this market |
 | 6043 | Cancels are disabled for this market |
