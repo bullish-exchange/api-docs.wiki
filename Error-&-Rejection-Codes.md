@@ -51,7 +51,7 @@
 | 3031 | Price is out of range  |
 | 3032 | Order is either closed or rejected |
 | 3033 | Leverage increase not permitted |
-| 3034 | Account specifc rate limit exceeded |
+| 3034 | Account specific rate limit exceeded |
 | 3035 | Global rate limit exceeded |
 | 3064 | Incoming order failed to make or take |
 | 3065 | Market open interest limit exceeded |
@@ -85,6 +85,92 @@
 | 6026 | Order GUID does not belong to the supplied auctionId |
 
 # REST API
+
+## Order errorCode Map
+
+- The `errorCode` is a field on a REST API error response which indicates why the order request was rejected.
+- The `errorCodeName` is the textual name which explains the `errorCode`.
+- While the exact wording of error messages may change, `errorCode` always refers to the same rejection reason in a general sense.
+- For instance, the `errorCode` 6023 will always refer to an order size outside the valid range.
+
+| errorCode | errorCodeName | Description |
+| ---------- | ---------------- | ---------------- |
+| 6006 | ORDER_BAD_PAYLOAD | Invalid order payload |
+| 6007 | ORDER_PROCESSING_EXCEPTION | Internal server error |
+| 6008 | HTTP_TRANSPORT_ERROR | Internal server error |
+| 6009 | BAD_TRANSACTION | Invalid transaction |
+| 6010 | BAD_SIGNATURE_FORMAT | Invalid signature format |
+| 6012 | INVALID_SIDE | Invalid side |
+| 6013 | INVALID_TYPE | Invalid type |
+| 6014 | INVALID_TIME_IN_FORCE | Invalid time in force |
+| 6015 | INVALID_ACCOUNT_TYPE | Invalid account type |
+| 6016 | DOUBLE_ID | Only one of clientOrderId/orderId expected |
+| 6017 | INVALID_TRANSFER_PAYLOAD | Invalid transfer payload |
+| 6018 | PRICE_MUST_BE_OF_TICK_SIZE | Price must be of tick size |
+| 6019 | BAD_PRICE_OR_QUANTITY | Bad price or quantity provided |
+| 6020 | PRICE_MUST_BE_POSITIVE | Price must be positive |
+| 6021 | INVALID_MARKET_ORDER | Invalid market order |
+| 6022 | QUANTITY_MUST_BE_POSITIVE | Quantity must be positive |
+| 6023 | ORDER_SIZE_OUTSIDE_VALID_RANGE | Order size outside valid range |
+| 6024 | INVALID_NONCE_HEADER | Invalid nonce header |
+| 6025 | INVALID_TIMESTAMP_HEADER | Invalid timestamp header |
+| 6026 | NO_MARKET_DATA | Market not available for order |
+| 6027 | INVALID_ACCOUNT_ID | Invalid account id |
+| 6028 | INVALID_SYMBOL | Invalid symbol |
+| 6029 | MISSING_SIGNATURE_HEADER | Missing signature header |
+| 6030 | MISSING_NONCE_HEADER | Missing nonce header |
+| 6031 | MISSING_TIMESTAMP_HEADER | Missing timestamp header |
+| 6032 | NO_ASSET_DATA | Asset not available for account |
+| 6033 | AUTHNZ_INVALID_SIGNATURE | Invalid signature |
+| 6034 | CANT_MAP_ACCOUNT_ID_TO_CLIENT_ID | Cannot find or create a client id for account |
+| 6035 | NONCE_MISMATCH | Nonce mismatch between command and header |
+| 6036 | TIMESTAMP_MISMATCH | Timestamp mismatch between command and header |
+| 6037 | FAILED_TO_EXTRACT_HEADERS | Invalid order payload |
+| 6038 | FAILED_TO_EXTRACT_AUTHORIZATION_HEADER | Invalid order payload |
+| 6039 | INVALID_OR_MISSING_TRADING_ACCOUNT_ID | Invalid or missing trading account ID. A valid trading account ID begins with 111 |
+| 6041 | TRANSFER_DISABLED | Transfers are disabled for this market |
+| 6042 | AMENDS_DISABLED | Amends are disabled for this market |
+| 6043 | CANCEL_DISABLED | Cancels are disabled for this market |
+| 6044 | ORDER_DISABLED | Orders are disabled for this market |
+| 6045 | MARGIN_ORDER_DISABLED | Margin orders are disabled for this market |
+| 6046 | SPOT_ORDER_DISABLED | Spot orders are disabled for this market |
+| 6050 | UNDERGOING_MAINTENANCE | The exchange is undergoing maintenance |
+| 6051 | ADD_LIQUIDITY_DISABLED | Adding liquidity is disabled for this market |
+| 6052 | REMOVE_LIQUIDITY_DISABLED | Removing liquidity is disabled for this market |
+| 6053 | INVALID_HANDLE | Invalid handle |
+| 6054 | INVALID_LIQUIDITY_ID | Invalid liquidity/instruction id |
+| 6055 | EXCHANGE_HALTED | Exchange is currently halted |
+| 6090 | FAILED_TO_TRACK_REQUEST | Failed to process request |
+| 6101 | INVALID_CANCEL_ID | Invalid cancel id |
+| 6102 | INVALID_DELAY_IN_SECONDS | Invalid delay in seconds |
+| 6103 | INVALID_COMMAND_TYPE | Invalid command type |
+| 6104 | INVALID_CLIENT_ORDER_ID | Invalid client order id |
+| 6105 | UNAUTHORIZED_COMMAND | Unauthorized to execute command |
+| 6106 | INVALID_COMMAND | Invalid command type |
+| 6107 | INVALID_REQUEST_BODY_SCHEMA | Invalid request body schema |
+| 6108 | INVALID_FEE_TIER | Invalid fee tier |
+| 6109 | INVALID_SIGNATURE | Invalid signature provided |
+| 6110 | INVALID_TIF_POST_ONLY | Invalid time in force for post only order |
+| 6111 | INVALID_TYPE_AMEND | Invalid type for amend order |
+| 6112 | AMEND_MISSING_FIELDS | Missing fields. Price, type or quantity must be provided |
+| 6114 | INVALID_MMP_CONFIGURATION_ASSET_SYMBOL | Invalid asset symbol provided in mmp configuration request |
+| 6115 | INVALID_WINDOW_TIME_IN_SECONDS | Invalid window time in seconds provided |
+| 6116 | INVALID_DELTA_LIMIT | Invalid delta limit provided |
+| 6117 | MISSING_ASSET_SYMBOL | Missing asset symbol |
+| 6118 | MISSING_FROZEN_TIME_IN_SECONDS | Frozen time in seconds must be provided |
+| 6119 | INVALID_FROZEN_TIME_IN_SECONDS | Invalid frozen time in seconds provided |
+| 6120 | MISSING_WINDOW_TIME_IN_SECONDS | Window time in seconds must be provided |
+| 6121 | INVALID_MMP_CONFIGURATION_REQUEST | Market Maker Protection configuration requires at least quantity limit or delta limit |
+| 6122 | MIN_QUANTITY_LIMIT | Quantity limit for market maker protection needs to be at least 1 if provided |
+| 6123 | MIN_DELTA_LIMIT | Delta limit for market maker protection needs to be at least 1 if provided |
+| 6124 | INVALID_QUANTITY_LIMIT | Invalid quantity limit provided |
+| 6125 | MAX_WINDOW_TIME_IN_SECONDS | Maximum window time in seconds is 600 |
+| 6126 | MAX_FROZEN_TIME_IN_SECONDS | Maximum frozen time in seconds is 3600 |
+| 6127 | INVALID_MARKET_TYPE | Invalid market type |
+| 6128 | ONLY_APPLICABLE_TO_DERIVATIVE_PRODUCTS | Only applicable to derivative products |
+| 6129 | INVALID_UNDERLYING_BASE_SYMBOL | Invalid underlying base symbol |
+| 6130 | INVALID_ORDER_ID | Invalid order id |
+| 6131 | INVALID_ORDER_TYPE_FOR_GTX | Auction orders only support MARKET and LIMIT order types |
 
 ## Order statusReasonCode Map
 
@@ -134,7 +220,7 @@
 | 3032 | Order is either closed or rejected |
 | 3047 | Leverage increase not permitted |
 | 3048 | Reached max borrowing |
-| 3049 | Mo more open loans available |
+| 3049 | No more open loans available |
 | 3051 | Insufficient iou balance |
 | 3052 | Insufficient uoi balance |
 | 3059 | Reached minimum collateral requirement |
@@ -161,26 +247,28 @@
 | 6003 | Matured  |
 | 6004 | Expired  |
 | 6005 | User cancelled |
+| 6006 | Engine rejected |
 | 6007 | Self cross prevention  |
+| 6008 | Price out of band |
+| 6009 | User removed |
+| 6010 | CTRL removed |
 | 6011 | Self cross prevention amend  |
 | 6012 | Stop limit amend  |
 | 6013 | Partially filled  |
 | 6014 | Order accepted  |
 | 6015 | Filled  |
-| 6018 | Price must be of tick size |
+| 6016 | Order amended |
+| 6017 | Unsolicited amended |
+| 6018 | Unsolicited cancelled |
 | 6019 | MMP cancelled  |
+| 6020 | Liquidation cancelled |
 | 6021 | Auction order unfilled at cross |
 | 6022 | Auction order excluded by price collar |
 | 6023 | Auction order cancelled due to insufficient margin |
 | 6024 | Auction order cancelled due to bulk cancel |
+| 6025 | Rollover cancelled |
 | 6026 | Order GUID does not belong to the supplied auctionId |
-| 6041 | Transfers are disabled for this market |
-| 6042 | Amends are disabled for this market |
-| 6043 | Cancels are disabled for this market |
-| 6044 | Orders are disabled for this market |
-| 6045 | Margin orders are disabled for this market |
-| 6046 | Spot orders are disabled for this market |
-| 6050 | The exchange is undergoing maintenance |
+| 6055 | Exchange is currently halted |
 
 ## Custody statusReasonCode Map
 
