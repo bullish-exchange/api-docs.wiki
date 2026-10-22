@@ -84,6 +84,7 @@
    | 6023 | Auction order cancelled due to insufficient margin |
    | 6024 | Auction order cancelled due to bulk cancel |
    | 6026 | Order GUID does not belong to the supplied auctionId |
+   | 6027 | Order cancelled: price is off-tick after tick size increase |
 
    # REST API
 
@@ -269,6 +270,7 @@
    | 6024 | Auction order cancelled due to bulk cancel |
    | 6025 | Rollover cancelled |
    | 6026 | Order GUID does not belong to the supplied auctionId |
+   | 6027 | Order cancelled: price is off-tick after tick size increase |
    | 6055 | Exchange is currently halted |
 
    ## Custody statusReasonCode Map
